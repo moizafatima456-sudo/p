@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moiza Fatima — Portfolio</title>
+  <meta name="description" content="Portfolio of Moiza Fatima, Computer Science Undergraduate at FUSST." />
+
+  <!-- Google Font: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== Sticky Navigation ===== -->
+  <header class="navbar glass" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">Moiza<span>.</span></a>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Dark / Light toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">◐</button>
+        <!-- Mobile menu button -->
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="container hero-content reveal">
+      <p class="hero-greet">Hello, I'm</p>
+      <h1 class="hero-name">Moiza Fatima</h1>
+      <h2 class="hero-title">Computer Science Undergraduate</h2>
+      <p class="hero-sub">
+        Foundation University School of Science and Technology
+        <span class="dot">•</span> CGPA: <strong>3.50</strong>
+      </p>
+
+      <div class="hero-buttons">
+        <a href="files/Moiza_Fatima_CV (1).pdf" download="Moiza_Fatima_CV.pdf" class="btn btn-primary">Download CV</a>
+        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title reveal">About Me</h2>
+      <div class="about-grid">
+        <div class="about-card glass reveal">
+          <p>
+            I'm <strong>Moiza Fatima</strong>, a Computer Science undergraduate at
+            Foundation University School of Science and Technology with a CGPA of 3.50.
+            I love building meaningful software — from full-stack web platforms and
+            AI-driven healthcare systems to embedded automation and immersive VR experiences.
+          </p>
+          <p>
+            My focus areas include <strong>web development</strong>,
+            <strong>artificial intelligence</strong>, <strong>database systems</strong> and
+            <strong>human-computer interaction</strong>. I enjoy turning research ideas into
+            clean, user-friendly products.
+          </p>
+          <div class="about-stats">
+            <div><h3>3.50</h3><span>CGPA</span></div>
+            <div><h3>6+</h3><span>Projects</span></div>
+            <div><h3>10+</h3><span>Technologies</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Education Timeline ===== -->
+  <section class="section alt" id="education">
+    <div class="container">
+      <h2 class="section-title reveal">Education</h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass">
+            <h3>BS Computer Science</h3>
+            <span class="time">2022 — Present</span>
+            <p>Foundation University School of Science and Technology — CGPA 3.50</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass">
+            <h3>Intermediate (FSc Pre-Engineering)</h3>
+            <span class="time">2020 — 2022</span>
+            <p>Completed pre-engineering with distinction.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass">
+            <h3>Matriculation (Science)</h3>
+            <span class="time">2018 — 2020</span>
+            <p>Strong foundation in mathematics and computer science.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section-title reveal">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card glass reveal"><h3>C++</h3><p>OOP & Data Structures</p></div>
+        <div class="skill-card glass reveal"><h3>Python</h3><p>AI & Automation</p></div>
+        <div class="skill-card glass reveal"><h3>Java</h3><p>OOP & Apps</p></div>
+        <div class="skill-card glass reveal"><h3>HTML / CSS</h3><p>Responsive UIs</p></div>
+        <div class="skill-card glass reveal"><h3>JavaScript</h3><p>Interactive Web</p></div>
+        <div class="skill-card glass reveal"><h3>SQL</h3><p>Databases</p></div>
+        <div class="skill-card glass reveal"><h3>Arduino</h3><p>Embedded Systems</p></div>
+        <div class="skill-card glass reveal"><h3>Unity / VR</h3><p>Immersive Experiences</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section class="section alt" id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">Projects</h2>
+      <div class="projects-grid">
+
+        <article class="project-card glass reveal">
+          <div class="project-thumb">
+            <span class="project-index">01</span>
+            <span class="project-mono">OVS</span>
+          </div>
+          <h3>Online Voting System</h3>
+          <p>A secure web-based voting platform with authentication, real-time results and admin dashboard.</p>
+          <div class="tags"><span>PHP</span><span>MySQL</span><span>JS</span></div>
+        </article>
+
+        <article class="project-card glass reveal">
+          <div class="project-thumb">
+            <span class="project-index">02</span>
+            <span class="project-mono">AAB</span>
+          </div>
+          <h3>Arduino Automated Barrier System</h3>
+          <p>IoT-based smart barrier using ultrasonic sensors and servo motors for automated gate control.</p>
+          <div class="tags"><span>Arduino</span><span>C++</span><span>IoT</span></div>
+        </article>
+
+        <article class="project-card glass reveal">
+          <div class="project-thumb">
+            <span class="project-index">03</span>
+            <span class="project-mono">AMS</span>
+          </div>
+          <h3>Attendance Management System</h3>
+          <p>Desktop application to track student attendance with reports, analytics and role-based access.</p>
+          <div class="tags"><span>Java</span><span>SQL</span></div>
+        </article>
+
+        <article class="project-card glass reveal">
+          <div class="project-thumb">
+            <span class="project-index">04</span>
+            <span class="project-mono">CKT</span>
+          </div>
+          <h3>Cricket Website</h3>
+          <p>Dynamic cricket fan website featuring live scores, team profiles and match highlights.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+        </article>
+
+        <article class="project-card glass reveal">
+          <div class="project-thumb">
+            <span class="project-index">05</span>
+            <span class="project-mono">PIQ</span>
+          </div>
+          <h3>PulseIQ — AI Healthcare System</h3>
+          <p>AI-driven health diagnostics platform that analyses patient data and provides smart insights.</p>
+          <div class="tags"><span>Python</span><span>AI/ML</span><span>Flask</span></div>
+        </article>
+
+        <article class="project-card glass reveal">
+          <div class="project-thumb">
+            <span class="project-index">06</span>
+            <span class="project-mono">VR</span>
+          </div>
+          <h3>Virtual Reality Research Project</h3>
+          <p>VR-based research exploring immersive learning environments and user interaction studies.</p>
+          <div class="tags"><span>Unity</span><span>C#</span><span>VR</span></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Achievements ===== -->
+  <section class="section" id="achievements">
+    <div class="container">
+      <h2 class="section-title reveal">Achievements</h2>
+      <div class="achievements-grid">
+        <div class="achievement glass reveal">
+          <span class="badge">I</span>
+          <h3>Dean's Honor List</h3>
+          <p>Recognized for academic excellence with a CGPA of 3.50.</p>
+        </div>
+        <div class="achievement glass reveal">
+          <span class="badge">II</span>
+          <h3>Project Showcase</h3>
+          <p>PulseIQ AI Healthcare System featured in university tech expo.</p>
+        </div>
+        <div class="achievement glass reveal">
+          <span class="badge">III</span>
+          <h3>Research Contributor</h3>
+          <p>Active contributor in a Virtual Reality research initiative.</p>
+        </div>
+        <div class="achievement glass reveal">
+          <span class="badge">IV</span>
+          <h3>Team Leadership</h3>
+          <p>Led multi-member teams across academic and development projects.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="section alt" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Get In Touch</h2>
+      <div class="contact-grid">
+        <a class="contact-card glass reveal" href="tel:03013230186">
+          <span class="icon">Tel</span>
+          <h3>Phone</h3>
+          <p>03013230186</p>
+        </a>
+        <a class="contact-card glass reveal" href="mailto:moizafatima456@gmail.com">
+          <span class="icon">Mail</span>
+          <h3>Email</h3>
+          <p>moizafatima456@gmail.com</p>
+        </a>
+        <div class="contact-card glass reveal">
+          <span class="icon">Map</span>
+          <h3>Location</h3>
+          <p>Islamabad, Pakistan</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> Moiza Fatima. All rights reserved.</p>
+      <div class="social">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="Twitter">Twitter</a>
+        <a href="mailto:moizafatima456@gmail.com" aria-label="Email">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
